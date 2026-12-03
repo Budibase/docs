@@ -22,7 +22,7 @@ Bug reports help us make Budibase better for everyone. When you create a bug, th
 
 > ❗️ Security Issue?
 >
-> If you've found a security issue, please email us directly at [hi@budibase.com](mailto:hi@budibase.com) instead of raising an issue
+> Please [report security vulnerabilities privately through GitHub](https://github.com/Budibase/budibase/security/advisories/new). If you cannot use GitHub, email [community@budibase.com](mailto:community@budibase.com). Keep vulnerability details out of public issues, discussions and pull requests. See the [Budibase security policy](https://github.com/Budibase/budibase/security/policy) for supported versions.
 
 You can report bugs and issues on our [Github Page](https://github.com/Budibase/budibase/discussions/categories/help). When reporting issues make sure to add as many details as possible, including error logs and console output when applicable.
 

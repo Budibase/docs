@@ -33,10 +33,4 @@ The self-hosted version of budibase can be deployed entirely inside your own net
 
 ### Found a vulnerability?
 
-You can get in touch with us regarding a vulnerability via email at [community@budibase.com](mailto:community@budibase.com).
-
-You can also disclose via huntr.dev. If you believe you have found a vulnerability, please disclose it on huntr and let us know.
-
-[https://huntr.dev/bounties/disclose](https://huntr.dev/bounties/disclose)
-
-This will enable us to review the vulnerability and reward you for your work!
+Please [report security vulnerabilities privately through GitHub](https://github.com/Budibase/budibase/security/advisories/new). If you cannot use GitHub, email [community@budibase.com](mailto:community@budibase.com). Keep vulnerability details out of public issues, discussions and pull requests. See the [Budibase security policy](https://github.com/Budibase/budibase/security/policy) for supported versions.
