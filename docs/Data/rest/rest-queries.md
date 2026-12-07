@@ -36,7 +36,7 @@ After clicking **Send**, the side panel displays the results of your query. You 
 Displays the status code, execution time, and payload size. You can inspect the raw response body, view the generated schema, and configure a transformer if needed.
 
 ### Request view
-Displays the exact HTTP request that Budibase sent to the endpoint, including the final URL, headers, query parameters, and body. 
+Displays the exact HTTP request that Budibase sent to the endpoint, including the final URL, headers, query parameters, and body.
 
 To protect your security, Budibase automatically sanitizes this preview:
 * **Credentials**: Sensitive headers like `Authorization`, `Cookie`, or `x-api-key` are redacted and displayed as badges (e.g., `Auth token` or `Redacted`).
@@ -72,7 +72,7 @@ Before production use:
 
 ## Transformer example (flatten nested response)
 
-javascript
+```javascript
 const from = data.from
 const to = data.to
 
@@ -82,6 +82,7 @@ return {
   toId: to.id,
   toSections: to.sections,
 }
+```
 
 
 After applying a transformer:
