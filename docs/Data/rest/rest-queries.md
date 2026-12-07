@@ -19,7 +19,7 @@ Create REST queries in the API Editor for a saved REST connection.
 3. Select the API connection to use
 4. Enter a clear query name
 5. Set HTTP method
-6. Enter endpoint path or full URL. Note that full URLs must include the protocol (e.g., `https://example.com`) and must match the origin (protocol and host) of the datasource base URL.
+6. Enter endpoint path or full URL, or click the lightning icon in the endpoint field to open the bindings drawer. Note that full URLs must include the protocol (e.g., `https://example.com`) and must match the origin (protocol and host) of the datasource base URL.
 7. Configure Params, Headers, Body, and Bindings
 8. Select an auth config (if required)
 9. Click **Send**
@@ -47,9 +47,9 @@ To protect your security, Budibase automatically sanitizes this preview:
 | Area | What to configure | Notes |
 | :-- | :-- | :-- |
 | Method | `GET`, `POST`, `PUT`, `PATCH`, `DELETE` | Must match endpoint contract |
-| URL/Path | Endpoint path or full URL | Usually path plus the connection base URL. Full URLs require a protocol prefix and must stay on the datasource origin. |
-| Params | Query-string key/value pairs | Supports bindings |
-| Headers | Request headers | Supports bindings and shared defaults |
+| URL/Path | Endpoint path or full URL | Usually path plus the connection base URL. Full URLs require a protocol prefix and must stay on the datasource origin. Supports Handlebars and JavaScript bindings via the lightning icon. |
+| Params | Query-string key/value pairs | Supports Handlebars and JavaScript bindings |
+| Headers | Request headers | Supports Handlebars and JavaScript bindings, and shared defaults |
 | Body | Payload for write/query APIs | Use valid JSON/XML/Text as required |
 | Projects | Assign query to one or more projects | Used for organizing workspace resources |
 | Auth selection | Connection auth config to apply | Choose per-query |
@@ -72,7 +72,7 @@ Before production use:
 
 ## Transformer example (flatten nested response)
 
-```javascript
+javascript
 const from = data.from
 const to = data.to
 
@@ -82,7 +82,7 @@ return {
   toId: to.id,
   toSections: to.sections,
 }
-```
+
 
 After applying a transformer:
 
