@@ -62,7 +62,7 @@ Use this action with the [S3 File Upload](doc:s3-file-upload) component.
 
 Use this action to export selected table rows as CSV or JSON.
 
-You can choose the delimiter for CSV exports and limit the exported columns.
+You can choose the delimiter for CSV exports, specify an optional custom file name, and limit the exported columns.
 
 ## Clear row selection
 
