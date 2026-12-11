@@ -50,10 +50,11 @@ In **OAuth & Permissions**, add:
 
 ### 3. Configure event subscriptions
 
-1. Open **Event Subscriptions**
-2. Enable events
-3. Set **Request URL** to the Budibase **Messaging endpoint URL**
-4. Subscribe to bot events:
+1. In your Slack app settings, open **Settings → Socket Mode** and make sure **Enable Socket Mode** is **off**. Budibase receives events at its HTTP endpoint. With Socket Mode on, Slack sends events over a WebSocket instead.
+2. Open **Event Subscriptions**
+3. Enable events
+4. Set **Request URL** to the Budibase **Messaging endpoint URL**
+5. Subscribe to bot events:
    * `app_mention`
    * `message.im`
    * `message.channels`
@@ -108,7 +109,7 @@ If **File attachments** is enabled in the agent deployment settings, users can u
 ## Troubleshooting
 
 * `Not configured` in Budibase: confirm both **Bot token** and **Signing secret** are saved.
-* Slack events not reaching Budibase: re-check **Request URL** and reinstall the app after scope/event changes.
+* If the **Request URL** shows **Verified** but mentions and DMs never reach Budibase, check that **Enable Socket Mode** is **off**. Confirm the URL matches the Budibase **Messaging endpoint URL** and reinstall the app after changing scopes or events.
 * Bot does not respond in channels: confirm the bot was invited to that channel.
 * Bot prompts to link before answering: run `/link` in Slack and complete the link handoff.
 * Webhook route errors: use the exact Budibase-generated endpoint URL from **Deployment**.
