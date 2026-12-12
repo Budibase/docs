@@ -53,6 +53,16 @@ This is useful for public forms, API-driven values, and other custom workflows.
 * Disabled
 * Validation
 
+## Styling
+
+When **Radio button type** is enabled, a **Customization** section appears in the **Styles** tab with color controls:
+
+* **Label color** - The color of the radio option label text.
+* **Background color** - The background color of the radio button circle.
+* **Border color** - The border color of the unselected radio button circle.
+* **Selected color** - The border and fill color of the selected radio button circle.
+* **Selected hover color** - The hover color of the selected radio button circle.
+
 ## Related pages
 
 * [Forms](doc:forms)

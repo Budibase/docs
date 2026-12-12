@@ -12,7 +12,7 @@ next:
 ---
 The `multi-select` option works like the [Option Picker](doc:option-picker), but it lets you select more than one option in the dropdown.
 
-> 📘 Explore features at Option Picker
+> ℹ Explore features at Option Picker
 >
 > To explore most features the multi-select picker offers, head over to the [Option Picker](doc:option-picker) page. This includes sources for the options, autocomplete, and more.
 
@@ -31,6 +31,14 @@ Unlike the option picker, which returns one value, the multi-select picker retur
 ## Checkboxes
 
 A multi-select picker can display as tickable options or as checkboxes. This is a visual choice and does not affect functionality. If you use checkboxes, you can also choose whether they display horizontally or vertically.
+
+When displayed as checkboxes, a **Customization** section appears in the **Styles** tab with color controls:
+
+* **Label color** - The color of the checkbox label text.
+* **Background color** - The background color of the checkbox.
+* **Border color** - The border color of unchecked boxes.
+* **Selected color** - The color of checked boxes.
+* **Selected hover color** - The hover color of checked boxes.
 
 ## Tutorial: Sum of selected items
 
