@@ -41,7 +41,7 @@ Each navigation item can define:
 * Role restrictions
 * Sub-links grouped under a parent item
 
-If you use sub-links, the parent item opens a drawer where you can add, update, or delete nested links. Sub-links inherit the parent item’s role restrictions.
+If you use sub-links, the parent item opens a drawer where you can add, update, or delete nested links. Sub-links inherit the parent item’s role restrictions. Parent navigation items can also be configured with their own link to navigate to an internal screen or external page.
 
 ## Logo settings
 
