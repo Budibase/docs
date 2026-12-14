@@ -23,6 +23,15 @@ Custom CSS here applies only to that component.
 
 Selectors are not supported in this field.
 
+## Add CSS selectors
+
+You can assign custom CSS classes and HTML IDs to a component in the `Styles` tab under **CSS selectors**:
+
+* **CSS classes**: Enter one or more class names separated by spaces or commas (for example, `my-component`).
+* **HTML ID**: Enter a unique ID without spaces (for example, `my-component-id`). IDs in repeaters are duplicated, so use a CSS class instead when styling repeated components.
+
+These attributes are applied directly to the component root element, allowing you to target components with custom rules in global styles or link to them using HTML ID anchors.
+
 ## Apply global styles
 
 Use an [Embed](doc:embed) component when you need page-wide CSS selectors.
