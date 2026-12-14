@@ -12,7 +12,7 @@ next:
 ---
 The `multi-select` option works like the [Option Picker](doc:option-picker), but it lets you select more than one option in the dropdown.
 
-> ℹ Explore features at Option Picker
+> 📘 Explore features at Option Picker
 >
 > To explore most features the multi-select picker offers, head over to the [Option Picker](doc:option-picker) page. This includes sources for the options, autocomplete, and more.
 
