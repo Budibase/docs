@@ -23,13 +23,9 @@ Keep the table restricted and use a public screen with a form. Have the form cal
 
 Follow [Create a secure public form](doc:public-form) for the setup steps. Review the automation's inputs and actions before publishing it; they define what a public user can submit.
 
-## Show selected data to signed-in users
+## Show selected data publicly
 
-Keep the source table restricted. Create a [view](doc:views) with filters for the rows and hidden columns for the fields you intend to show. Set the view's **Access** to the intended signed-in role and check both its read and write permissions. A view limits the data returned through that view without making the source table public.
-
-Do not set a view's **Access** to **Public user** just to create a read-only public display. A screen with no edit button does not enforce read-only access.
-
-For signed-out visitors, use static content for information that changes rarely. For live data from an external database, a narrowly scoped public read-only query can return only approved rows and fields. Back it with a database account that cannot write, and review its inputs and output before publishing it.
+Keep the source table restricted. Create a read query that returns only the rows and fields you want to show, set the query's **Access** to **Public user**, and use it on the public screen. Use read-only credentials for the data source and constrain any parameters that callers can supply. For data that changes rarely, consider static content instead.
 
 ## Review public queries
 
