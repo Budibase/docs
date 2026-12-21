@@ -15,7 +15,7 @@ Public permissions let people use a resource without signing in.
 
 Setting a table's **Access** to **Public user** grants the public role both read and write access. Public users may be able to read rows and change stored data, even when your app's screens do not show those actions. Setting a view's **Access** to **Public user** also grants read and write access through that view.
 
-Avoid making a table public just to add a form or display part of its data. A public table can expose information you did not intend to share, including rows added later. It also lets untrusted users change data. Screen visibility is not a substitute for table permissions.
+A public table can expose information you did not intend to share, including rows added later. It also lets untrusted users change data. Screen visibility is not a substitute for table permissions.
 
 ## Collect submissions without exposing the table
 
@@ -37,4 +37,4 @@ Anyone can run a query with **Public user** access, even outside the screens whe
 2. Review the form automation or query for the exact data and actions it exposes. Check related resources separately.
 3. Test a public form or query as a signed-out user. Confirm it exposes only the intended action or data, and that the restricted table cannot be read or changed directly. For a restricted view, test with a user in the intended role and one without it.
 
-If a table, view, or query is already public, change its **Access** to a restricted role and review any public resources that use it.
+We recommend if a table, view, or query is already public, that you change its **Access** to a restricted role and review any public resources that use it.
