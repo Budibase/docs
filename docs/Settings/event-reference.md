@@ -720,7 +720,7 @@ All events that are currently produced are listed below. In addition to the comm
 
 ```json
 {
-   "layoutId" "string"
+   "layoutId": "string"
 }
 ```
 
@@ -728,7 +728,7 @@ All events that are currently produced are listed below. In addition to the comm
 
 ```json
 {
-   "layoutId" "string"
+   "layoutId": "string"
 }
 ```
 
