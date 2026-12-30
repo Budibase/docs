@@ -414,7 +414,7 @@ The full set of variables can be found in our repo, in the file [.env](https://r
       </td>
 
       <td>
-        By default, Budibase verifies the TLS certificate of the SMTP server. If your mail server uses a self-signed certificate, you can set this variable to 'true' to disable certificate verification and allow unauthorized connections.
+        By default, Budibase verifies the TLS certificate of the SMTP server. If your mail server uses a self-signed certificate, you can set this variable to 'false' to disable certificate verification and allow unauthorized connections.
       </td>
     </tr>
 
